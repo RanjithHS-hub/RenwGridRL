@@ -1,0 +1,5 @@
+{
+  "name": "RenewGridRL",
+  "description": "An adaptive Multi-Agent Reinforcement Learning dashboard for real-time renewable energy grid management, optimizing curtailment and balancing load in developing country grids.",
+  "requestFramePermissions": []
+}
